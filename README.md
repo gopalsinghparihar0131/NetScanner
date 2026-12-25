@@ -1,7 +1,6 @@
 # 🔍 **PortSniffer Xtreme** 🚀  
 *Blazing-fast port scanner that uncovers hidden network entry points like a digital bloodhound!*  
 
-![Banner](https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif)
 
 ---
 
@@ -109,5 +108,4 @@ MIT © [Harshit Bhati] - Hack responsibly!
 
 ---
 
-### 🎉 **Happy (ethical) hacking!** 🎉
-![Hacker GIF](https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif)
+
